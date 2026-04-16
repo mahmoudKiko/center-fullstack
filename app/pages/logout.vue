@@ -26,5 +26,9 @@ onMounted(() => {
 <template>
   <div style="padding:20px">
     جاري تسجيل الخروج...
+
+
+
+    sdssd
   </div>
 </template>
